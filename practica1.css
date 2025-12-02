@@ -1,0 +1,107 @@
+body {
+background-color: rgba(0, 0, 0, 0.966);
+color: white;
+font-family: Arial, sans-serif;
+padding: 20px;
+
+}
+p {
+    font-size: 25px;
+    padding: 20px;
+    text-align: center;
+}
+/* From Uiverse.io by Kabak */ 
+button {
+    text-align: center;
+  height: 50px;
+  margin: 5px;
+  width: 120px;
+  background: #333;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  cursor: pointer;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: Consolas, Courier New, monospace;
+  border: solid #404c5d 1px;
+  font-size: 16px;
+  color: rgb(161, 161, 161);
+  -webkit-transition: 500ms;
+  transition: 500ms;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #2e2d2d, #212121);
+  -webkit-box-shadow: -1px -5px 15px #41465b, 5px 5px 15px #41465b,
+    inset 5px 5px 10px #212121, inset -5px -5px 10px #212121;
+  box-shadow: -1px -5px 15px #41465b, 5px 5px 15px #41465b,
+    inset 5px 5px 10px #212121, inset -5px -5px 10px #212121;
+}
+
+button:hover {
+  -webkit-box-shadow: 1px 1px 13px #20232e, -1px -1px 13px #545b78;
+  box-shadow: 1px 1px 13px #20232e, -1px -1px 13px #545b78;
+  color: #d6d6d6;
+  -webkit-transition: 500ms;
+  transition: 500ms;
+  text-align: center;
+}
+
+button:active {
+  -webkit-box-shadow: 1px 1px 13px #20232e, -1px -1px 33px #545b78;
+  box-shadow: 1px 1px 13px #20232e, -1px -1px 33px #545b78;
+  color: #d6d6d6;
+  -webkit-transition: 100ms;
+  transition: 100ms;
+  text-align: center;
+}
+strong {
+    font-size: 40px;
+    text-align: center;
+    padding: 200px;
+}
+
+summary {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+}
+/* estilos para tarjetas de producto */
+
+.tarjeta-producto {
+    background-color: #1d1d1d;
+    border: 1px solid #444;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+/*estilos de cuadriculas*/
+
+details ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+  padding: 0%;
+  margin: 20px 0;
+  justify-content: center;
+}
+details ul li {
+  flex-basis: 300px;
+  flex-grow: 1;
+  max-width: 350px;
+  
+}
+  img {
+    max-width: 100%;
+}
+.imagen-contenedor {
+  text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid #8979aa;
+  
+}
